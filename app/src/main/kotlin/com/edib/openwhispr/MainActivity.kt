@@ -150,7 +150,7 @@ class MainActivity : AppCompatActivity() {
             layoutParams = LinearLayout.LayoutParams(dp(40), dp(40)).apply { marginEnd = dp(12) }
         })
         header.addView(TextView(this).apply {
-            text = "OpenWispr"
+            text = getString(R.string.app_name)
             textSize = 32f
         })
         outer.addView(header)
@@ -564,7 +564,7 @@ class MainActivity : AppCompatActivity() {
 
         aboutGroup.addView(settingsRow(getString(R.string.github), getString(R.string.github_summary)) {
             try {
-                startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/EdiBianco/OpenWhispr")))
+                startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/harshutourtravels-alt/Sanjay-ai-voice-")))
             } catch (e: Exception) {
                 toast(getString(R.string.open_browser_failed, e.message ?: getString(R.string.unknown_error)))
             }
@@ -1043,7 +1043,7 @@ class MainActivity : AppCompatActivity() {
     private fun showUpdateDownload(version: String): View {
         val content = findViewById<android.view.ViewGroup>(android.R.id.content)
         val screen = layoutInflater.inflate(R.layout.update_download, content, false)
-        screen.findViewById<TextView>(R.id.update_subtitle).text = "OpenWispr · v${version.removePrefix("v")}"
+        screen.findViewById<TextView>(R.id.update_subtitle).text = "${getString(R.string.app_name)} · v${version.removePrefix("v")}"
         // Set in code: the style's 48dp default was winning over the layout attribute.
         screen.findViewById<com.google.android.material.progressindicator.CircularProgressIndicator>(R.id.update_progress).apply {
             indicatorSize = dp(240)
@@ -1085,7 +1085,7 @@ class MainActivity : AppCompatActivity() {
      * saved to Downloads first, because uninstalling wipes the app's cache. Then the
      * user backs up, uninstalls 3.x, installs the saved APK, and restores the backup. */
     private fun showMigrationToV4(info: UpdateChecker.UpdateInfo, file: java.io.File) {
-        val name = "openwispr-v${info.version.removePrefix("v")}.apk"
+        val name = "sanjay-ai-voice-v${info.version.removePrefix("v")}.apk"
         val saved = saveApkToDownloads(file, name)
         android.app.AlertDialog.Builder(this)
             .setTitle(R.string.migration_title)

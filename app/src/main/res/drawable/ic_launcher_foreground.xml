@@ -1,54 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  OpenWhispr launcher icon: a circular silhouette built from horizontal
-  rounded-cap bars of varying width (a digital sound-wave / VU-meter
-  motif), white on the dark "glass" adaptive-icon background.
+  Sanjay AI Voice launcher icon: a white microphone with sound waves on
+  either side, drawn over the saffron adaptive-icon background.
 -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <path
-        android:fillColor="#00000000"
-        android:pathData="M38,24h32"
-        android:strokeColor="#FFFFFFFF"
-        android:strokeLineCap="round"
-        android:strokeWidth="7" />
-    <path
-        android:fillColor="#00000000"
-        android:pathData="M26.5,34h55"
-        android:strokeColor="#FFFFFFFF"
-        android:strokeLineCap="round"
-        android:strokeWidth="7" />
-    <path
-        android:fillColor="#00000000"
-        android:pathData="M21.5,44h65"
-        android:strokeColor="#FFFFFFFF"
-        android:strokeLineCap="round"
-        android:strokeWidth="7" />
-    <path
-        android:fillColor="#00000000"
-        android:pathData="M20,54h68"
-        android:strokeColor="#FFFFFFFF"
-        android:strokeLineCap="round"
-        android:strokeWidth="7" />
-    <path
-        android:fillColor="#00000000"
-        android:pathData="M21.5,64h65"
-        android:strokeColor="#FFFFFFFF"
-        android:strokeLineCap="round"
-        android:strokeWidth="7" />
-    <path
-        android:fillColor="#00000000"
-        android:pathData="M26.5,74h55"
-        android:strokeColor="#FFFFFFFF"
-        android:strokeLineCap="round"
-        android:strokeWidth="7" />
-    <path
-        android:fillColor="#00000000"
-        android:pathData="M38,84h32"
-        android:strokeColor="#FFFFFFFF"
-        android:strokeLineCap="round"
-        android:strokeWidth="7" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M44,40a10,10 0,0 1,20 0v14a10,10 0,0 1,-20 0z" />
+    <path android:fillColor="#00000000" android:pathData="M35,52a19,19 0,0 0,38 0" android:strokeColor="#FFFFFFFF" android:strokeLineCap="round" android:strokeWidth="5" />
+    <path android:fillColor="#00000000" android:pathData="M54,71v10M44,81h20" android:strokeColor="#FFFFFFFF" android:strokeLineCap="round" android:strokeWidth="5" />
+    <path android:fillColor="#00000000" android:pathData="M26,40a20,20 0,0 0,0 24M82,40a20,20 0,0 1,0 24" android:strokeColor="#FFFFFFFF" android:strokeLineCap="round" android:strokeWidth="4" />
 </vector>

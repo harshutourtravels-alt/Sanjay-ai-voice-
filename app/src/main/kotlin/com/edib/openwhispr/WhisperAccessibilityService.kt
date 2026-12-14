@@ -276,7 +276,7 @@ class WhisperAccessibilityService : AccessibilityService() {
     private fun localUnavailableMessage(): String =
         if (localModelLoading) "Local model is still loading, try again in a moment"
         else localModelError
-            ?: "No local model. Download one in OpenWispr, or turn on cloud transcription"
+            ?: "No local model. Download one in Sanjay AI Voice, or turn on cloud transcription"
 
     /** Reload local model (called from MainActivity when settings change) */
     fun reloadModel() { thread { initLocalModel() } }

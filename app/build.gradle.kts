@@ -28,11 +28,11 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.edib.openwhispr"
+        applicationId = "com.sanjay.aivoice"
         minSdk = 30
         targetSdk = 35
-        versionCode = 46
-        versionName = "4.0.6"
+        versionCode = 47
+        versionName = "4.1.0"
 
         ndk { abiFilters += "arm64-v8a" }
     }

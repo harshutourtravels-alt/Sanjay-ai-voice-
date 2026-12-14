@@ -12,3 +12,6 @@ keystore.properties
 *.jks
 *.keystore
 *.p12
+
+# Public fallback signing key used by CI when no signing secrets are set (see README).
+!signing/fallback.keystore

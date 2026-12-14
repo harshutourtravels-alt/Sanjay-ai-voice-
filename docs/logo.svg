@@ -1,19 +1,18 @@
-<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="128" height="128" viewBox="0 0 108 108" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <radialGradient id="glass" cx="50%" cy="40%" r="75%">
-      <stop offset="0%" stop-color="#2C2C30"/>
-      <stop offset="55%" stop-color="#161618"/>
-      <stop offset="100%" stop-color="#08080A"/>
+    <radialGradient id="g" cx="54" cy="40" r="85" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFA040"/>
+      <stop offset=".5" stop-color="#F57C00"/>
+      <stop offset="1" stop-color="#D84315"/>
     </radialGradient>
   </defs>
-  <rect width="128" height="128" rx="28" fill="url(#glass)"/>
-  <g transform="translate(10, 10)" stroke="white" stroke-width="7" stroke-linecap="round">
-    <line x1="38" y1="24" x2="70" y2="24"/>
-    <line x1="26.5" y1="34" x2="81.5" y2="34"/>
-    <line x1="21.5" y1="44" x2="86.5" y2="44"/>
-    <line x1="20" y1="54" x2="88" y2="54"/>
-    <line x1="21.5" y1="64" x2="86.5" y2="64"/>
-    <line x1="26.5" y1="74" x2="81.5" y2="74"/>
-    <line x1="38" y1="84" x2="70" y2="84"/>
+  <rect width="108" height="108" rx="24" fill="url(#g)"/>
+  <g transform="translate(54 54) scale(1.15) translate(-54 -55.5)">
+    <path fill="#fff" d="M44,40a10,10 0,0 1,20 0v14a10,10 0,0 1,-20 0z"/>
+    <g fill="none" stroke="#fff" stroke-linecap="round">
+      <path stroke-width="5" d="M35,52a19,19 0,0 0,38 0"/>
+      <path stroke-width="5" d="M54,71v10M44,81h20"/>
+      <path stroke-width="4" d="M26,40a20,20 0,0 0,0 24M82,40a20,20 0,0 1,0 24"/>
+    </g>
   </g>
 </svg>

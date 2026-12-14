@@ -1,10 +1,25 @@
 <p align="center">
-  <img src="docs/logo.svg" width="128" height="128" alt="OpenWispr Logo">
+  <img src="docs/logo.svg" width="128" height="128" alt="Sanjay AI Voice logo">
 </p>
 
-# OpenWispr
+# Sanjay AI Voice
 
-[![Download APK - Latest Version](https://img.shields.io/github/v/release/EdiBianco/OpenWhispr?label=Download%20APK&logo=android)](https://github.com/EdiBianco/OpenWhispr/releases/latest)
+[![Download APK](https://img.shields.io/github/v/release/harshutourtravels-alt/Sanjay-ai-voice-?label=Download%20APK&logo=android)](https://github.com/harshutourtravels-alt/Sanjay-ai-voice-/releases/latest)
+
+Sanjay AI Voice is push-to-talk voice typing for Android. It is based on
+[OpenWispr](https://github.com/EdiBianco/OpenWhispr) by EdiBianco (Apache 2.0);
+the original license is kept in [LICENSE](LICENSE). The rest of this README
+describes the app as it came from OpenWispr.
+
+## Signing
+
+The **Build APK** workflow signs with your own key when these repository
+secrets are set: `RELEASE_KEYSTORE_BASE64`, `RELEASE_KEYSTORE_PASSWORD`,
+`RELEASE_KEY_ALIAS`, `RELEASE_KEY_PASSWORD`. Without them it falls back to
+`signing/fallback.keystore`, whose password is public (`android`), so anyone
+could sign an APK that installs over this app. That is fine for personal use;
+for wider distribution, set the secrets. Changing the key later means
+uninstalling once and reinstalling (back up settings first).
 
 Free, open-source, on-device push-to-talk dictation for Android — a free alternative to [Wispr Flow](https://wisprflow.ai).
 

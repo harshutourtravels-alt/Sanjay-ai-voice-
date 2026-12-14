@@ -9,6 +9,11 @@ No internal/process notes (CI changes, release cleanup, repo housekeeping,
 etc.) -- if it wouldn't mean anything to someone who just installed the app,
 it doesn't belong here.
 
+## 4.1.0
+- Now Sanjay AI Voice: new name and a new saffron microphone icon
+- Installs as its own app, so it can sit next to OpenWispr on the same phone
+- Updates now come from the Sanjay AI Voice releases
+
 ## 4.0.6
 - Bubble size: a preview circle shows the new size where the bubble sits while you slide
 

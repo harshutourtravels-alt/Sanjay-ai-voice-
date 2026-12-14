@@ -33,15 +33,26 @@ jobs:
           yes | "$SDKMANAGER" --licenses > /dev/null || true
           "$SDKMANAGER" "platforms;android-35" "build-tools;35.0.0"
 
-      - name: Write release signing config from secrets
+      - name: Write release signing config
         env:
           KEYSTORE_BASE64: ${{ secrets.RELEASE_KEYSTORE_BASE64 }}
           STORE_PASSWORD: ${{ secrets.RELEASE_KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
           KEY_PASSWORD: ${{ secrets.RELEASE_KEY_PASSWORD }}
         run: |
-          KEYSTORE="$RUNNER_TEMP/release.jks"
-          echo "$KEYSTORE_BASE64" | base64 --decode > "$KEYSTORE"
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            # Private key from repository secrets (recommended).
+            KEYSTORE="$RUNNER_TEMP/release.jks"
+            echo "$KEYSTORE_BASE64" | base64 --decode > "$KEYSTORE"
+          else
+            # No secrets set: sign with the public fallback key in signing/,
+            # so every build has the same signature and in-app updates work.
+            echo "::warning::No signing secrets set; using the public fallback key in signing/fallback.keystore"
+            KEYSTORE="$GITHUB_WORKSPACE/signing/fallback.keystore"
+            STORE_PASSWORD=android
+            KEY_ALIAS=sanjayaivoice
+            KEY_PASSWORD=android
+          fi
           {
             echo "storeFile=$KEYSTORE"
             echo "storePassword=$STORE_PASSWORD"
@@ -65,12 +76,12 @@ jobs:
       - name: Rename APK with version
         run: |
           mkdir -p dist
-          cp app/build/outputs/apk/release/app-release.apk "dist/openwispr-v${{ steps.version.outputs.version }}.apk"
+          cp app/build/outputs/apk/release/app-release.apk "dist/sanjay-ai-voice-v${{ steps.version.outputs.version }}.apk"
 
       - name: Upload APK as workflow artifact
         uses: actions/upload-artifact@v4
         with:
-          name: openwispr-release-apk
+          name: sanjay-ai-voice-apk
           path: dist/*.apk
 
       - name: Extract changelog for this version
@@ -91,9 +102,9 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v${{ steps.version.outputs.version }}
-          name: OpenWispr v${{ steps.version.outputs.version }}
+          name: Sanjay AI Voice v${{ steps.version.outputs.version }}
           body: |
-            Free, open-source push-to-talk dictation for Android. Build from commit `${{ github.sha }}`.
+            Sanjay AI Voice: push-to-talk voice typing for Android, based on OpenWispr. Build from commit `${{ github.sha }}`.
             Transcription + cleanup via Groq (`whisper-large-v3` + `openai/gpt-oss-120b`) with your own API key, or fully on-device with no key or internet needed.
 
             **What's new:**
